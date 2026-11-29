@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you refer to this note, please cite it as below."
+title: "A limit for Feige-Kim-Ofek type certificates for random 3-CNF, even on subformulas"
+version: "0.1.0"
+date-released: 2026-11-29
+authors:
+  - alias: avaava791
+license: CC-BY-4.0
+keywords:
+  - proof complexity
+  - random 3-SAT
+  - refutation certificates
+  - even covers
+  - semidefinite programming
+abstract: >-
+  For a random 3-CNF with n variables and m = beta*n clauses, if beta <= c0*n^0.4 then with
+  probability 1 - O(n^-0.2) - p_L (Section 2) no subformula admits a refutation certificate of the Feige-Kim-Ofek form
+  (inconsistent even covers with bounded multiplicity, with the quadratic part bounded by a top
+  eigenvalue or by the unit-diagonal SDP value). A negative result for certificates of this form
+  only. Proofs on paper, checked by separate model instances; not peer-reviewed. The constants are shown to exist only. The variance
+  estimate in step (P8) and Remark 2.5 are given in outline, and the correspondence with every variant of the
+  original FKO witness is not checked. Prepared with Anthropic's Claude.

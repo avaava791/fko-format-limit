@@ -1,0 +1,13 @@
+Copyright 2026 avaava791
+
+The note and documentation in this repository (manuscript.md, summary_ja.md,
+README.md, README_ja.md, records/README.md, and all other *.md files) and the
+data produced by the scripts (*.json, table.txt, cancel_table.md) are licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+To view a copy of this license, visit
+https://creativecommons.org/licenses/by/4.0/
+(legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
+
+The scripts (scripts/**/*.py and scripts/**/*.sh) are licensed under the
+Apache License, Version 2.0; see the file LICENSE.
