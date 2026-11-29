@@ -2,6 +2,11 @@ cff-version: 1.2.0
 message: "If you refer to this note, please cite it as below."
 title: "A limit for Feige-Kim-Ofek type certificates for random 3-CNF, even on subformulas"
 version: "0.1.0"
+doi: 10.5281/zenodo.24646659
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24646658
+    description: "Concept DOI (all versions)"
 date-released: 2026-11-29
 authors:
   - alias: avaava791

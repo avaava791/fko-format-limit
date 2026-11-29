@@ -1,5 +1,7 @@
 # A limit for Feige–Kim–Ofek type certificates for random 3-CNF, even on subformulas
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24646659.svg)](https://doi.org/10.5281/zenodo.24646659)
+
 **Result.** For a random 3-CNF with n variables and m = βn clauses, there is a constant c₀ > 0 such that, if β ≤ c₀·n^{0.4}, then with high probability **no subformula** admits a refutation certificate of the Feige–Kim–Ofek form: a family of inconsistent even covers (each clause used at most r times) whose count beats r·(imbalance + a bound on the quadratic part)/2, where the quadratic part is bounded either by a top eigenvalue (spectral form) or by the value of the unit-diagonal semidefinite program (SDP form). It also applies, up to constants, to the certificate used in the sketch of [GKM, Lemma 9.6] (Guruswami–Kothari–Manohar), not to the [Wit17] 2-XOR part. See `manuscript.md`, Section 2, for the exact statement and the probability bound.
 
 This is **a negative result for certificates of this form**, proved within that model. It says nothing about other refutation methods, about algorithms for finding certificates, or about computational complexity classes.
@@ -31,3 +33,5 @@ The arguments, code and this note were developed with Claude (Anthropic). Each p
 
 ## Citation
 See `CITATION.cff`.
+
+Archived on Zenodo: this version (v0.1.0), DOI [10.5281/zenodo.24646659](https://doi.org/10.5281/zenodo.24646659); all versions, DOI [10.5281/zenodo.24646658](https://doi.org/10.5281/zenodo.24646658).
