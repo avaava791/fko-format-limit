@@ -1,13 +1,13 @@
 cff-version: 1.2.0
 message: "If you refer to this note, please cite it as below."
 title: "A limit for Feige-Kim-Ofek type certificates for random 3-CNF, even on subformulas"
-version: "0.1.0"
-doi: 10.5281/zenodo.24646659
+version: "0.2.0"
+doi: 10.5281/zenodo.24646658
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24646658
     description: "Concept DOI (all versions)"
-date-released: 2026-11-29
+date-released: 2026-12-01
 authors:
   - alias: avaava791
 license: CC-BY-4.0
@@ -17,6 +17,7 @@ keywords:
   - refutation certificates
   - even covers
   - semidefinite programming
+  - signed graphs
 abstract: >-
   For a random 3-CNF with n variables and m = beta*n clauses, if beta <= c0*n^0.4 then with
   probability 1 - O(n^-0.2) - p_L (Section 2) no subformula admits a refutation certificate of the Feige-Kim-Ofek form
@@ -24,4 +25,7 @@ abstract: >-
   eigenvalue or by the unit-diagonal SDP value). A negative result for certificates of this form
   only. Proofs on paper, checked by separate model instances; not peer-reviewed. The constants are shown to exist only. The variance
   estimate in step (P8) and Remark 2.5 are given in outline, and the correspondence with every variant of the
-  original FKO witness is not checked. Prepared with Anthropic's Claude.
+  original FKO witness is not checked. Version 0.2 adds Section 7: counting sides
+  obtained by integer reasoning from the covers' hitting premises, or by Max-2-LIN bounds on a clause-labelled
+  signed graph, are at most O(log n)*m'/k at polynomial size with bounded label size; with the SDP bound this excludes,
+  with the probability of Section 2, certificates with such counting sides on every subformula for beta <= c0'*n^0.4/(log n)^0.4. Section 7 covers these forms only; the bound t/r <= m/k for the count itself is due to FKO. Prepared with Anthropic's Claude.
